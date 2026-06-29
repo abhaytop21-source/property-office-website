@@ -1,137 +1,578 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Shiv Shambho Properties</title>
+
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shiv Shambho Properties | Buy • Sell • Rent</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
 </head>
+
 <body>
 
-<!-- Hero Section -->
-<section class="hero">
-    <div class="overlay">
-        <h1>Shiv Shambho Properties</h1>
-        <h3>Buy | Sell | Rent</h3>
-        <p>Your Trusted Real Estate Partner</p>
-        <a href="tel:7276749570" class="btn">📞 Call Now</a>
-        <a href="https://wa.me/917276749570" class="btn whatsapp">💬 WhatsApp</a>
+    <!-- =======================
+           NAVBAR           
+    ======================== -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-house"></i>
+
+            <h2>Shiv Shambho Properties</h2>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#properties">Properties</a></li>
+
+                <li><a href="#gallery">Gallery</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <a href="tel:7276749570" class="call-btn">
+
+            <i class="fa-solid fa-phone"></i>
+
+            Call Now
+
+        </a>
+
+    </header>
+
+
+
+    <!-- =======================
+            HERO SECTION
+    ======================== -->
+
+    <section class="hero" id="home">
+
+        <div class="overlay">
+
+            <h1>Find Your Dream Property</h1>
+
+            <p>
+
+                Buy • Sell • Rent
+
+                <br><br>
+
+                Trusted Property Consultant in Karjat
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#properties" class="btn">
+
+                    Explore Properties
+
+                </a>
+
+                <a href="https://wa.me/917276749570"
+                    class="btn whatsapp"
+                    target="_blank">
+
+                    💬 WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =======================
+            ABOUT US
+    ======================== -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <h2>About Shiv Shambho Properties</h2>
+
+            <p>
+
+                Shiv Shambho Properties is a trusted real estate consultancy
+                helping customers buy, sell and rent residential,
+                commercial and investment properties.
+
+                We provide genuine property guidance,
+                transparent documentation,
+                legal assistance,
+                and complete customer support.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =======================
+            SERVICES
+    ======================== -->
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-house"></i>
+
+                <h3>Buy Property</h3>
+
+                <p>
+
+                    Buy verified residential
+                    and commercial properties.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-building"></i>
+
+                <h3>Sell Property</h3>
+
+                <p>
+
+                    Sell your property
+                    at the best market value.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-key"></i>
+
+                <h3>Rent Property</h3>
+
+                <p>
+
+                    Affordable rental homes,
+                    shops and offices.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-file-signature"></i>
+
+                <h3>Documentation</h3>
+
+                <p>
+
+                    Complete documentation,
+                    registration and legal support.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =======================
+        PROPERTY SEARCH
+    ======================== -->
+
+    <section class="search">
+
+        <h2>Find Your Dream Property</h2>
+
+        <div class="search-box">
+
+            <select>
+
+                <option>Purpose</option>
+
+                <option>Buy</option>
+
+                <option>Sell</option>
+
+                <option>Rent</option>
+
+            </select>
+
+            <select>
+
+                <option>Property Type</option>
+
+                <option>Apartment</option>
+
+                <option>Villa</option>
+
+                <option>Farm House</option>
+
+                <option>Commercial Shop</option>
+
+                <option>Plot</option>
+
+            </select>
+
+            <input
+                type="text"
+                placeholder="Enter Location">
+
+            <select>
+
+                <option>Budget</option>
+
+                <option>Below ₹10 Lakhs</option>
+
+                <option>₹10 - ₹25 Lakhs</option>
+
+                <option>₹25 - ₹50 Lakhs</option>
+
+                <option>Above ₹50 Lakhs</option>
+
+            </select>
+
+            <button>
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Search
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =======================
+        FEATURED PROPERTIES
+    ======================== -->
+
+    <section class="properties" id="properties">
+
+        <h2>Featured Properties</h2>
+
+        <div class="property-container">
+
+            <div class="property-card">
+
+                <img src="house1.jpg" alt="House">
+
+                <div class="property-content">
+
+                    <h3>2 BHK Apartment</h3>
+
+                    <p>📍 Karjat</p>
+
+                    <h4>₹25 Lakhs</h4>
+
+                    <button>View Details</button>
+
+                </div>
+
+            </div>
+
+            <div class="property-card">
+
+                <img src="house2.jpg" alt="Shop">
+
+                <div class="property-content">
+
+                    <h3>Commercial Shop</h3>
+
+                    <p>📍 Karjat Market</p>
+
+                    <h4>₹10,000 / Month</h4>
+
+                    <button>View Details</button>
+
+                </div>
+
+            </div>
+
+            <div class="property-card">
+
+                <img src="house1.jpg" alt="Plot">
+
+                <div class="property-content">
+
+                    <h3>Residential Plot</h3>
+
+                    <p>📍 Kadav</p>
+
+                    <h4>₹18 Lakhs</h4>
+
+                    <button>View Details</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =======================
+        COMPANY STATS
+======================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>500+</h2>
+        <p>Properties Listed</p>
     </div>
+
+    <div class="stat-box">
+        <h2>150+</h2>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>10+</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Customer Support</p>
+    </div>
+
 </section>
 
-<!-- Services -->
-<section class="services">
-    <h2>Our Services</h2>
-    <div class="service-box">
-        <h3>🏠 Buy Property</h3>
-        <p>Find your dream home at best prices.</p>
+
+<!-- =======================
+        TESTIMONIALS
+======================= -->
+
+<section class="testimonials">
+
+    <h2>What Our Clients Say</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial">
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Excellent service and genuine property dealer.
+                Highly recommended.
+            </p>
+
+            <h4>— Rahul Patil</h4>
+
+        </div>
+
+        <div class="testimonial">
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Very professional team.
+                Transparent process and great support.
+            </p>
+
+            <h4>— Sneha Joshi</h4>
+
+        </div>
+
+        <div class="testimonial">
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Found my dream home through Shiv Shambho Properties.
+            </p>
+
+            <h4>— Amit Shah</h4>
+
+        </div>
+
     </div>
-    <div class="service-box">
-        <h3>🏢 Sell Property</h3>
-        <p>We help you sell quickly with best deals.</p>
-    </div>
-    <div class="service-box">
-        <h3>🏬 Rent Property</h3>
-        <p>Residential & Commercial properties available.</p>
-    </div>
+
 </section>
 
-<!-- Advanced Search -->
-<section class="search">
-    <h2>Find Your Property</h2>
 
-    <div class="search-box">
 
-        <!-- Type -->
-        <select>
-            <option value="">Property Type</option>
-            <option>Buy</option>
-            <option>Sell</option>
-            <option>Rent</option>
-        </select>
+<!-- =======================
+        PROPERTY GALLERY
+======================= -->
 
-        <!-- Location -->
-        <input type="text" placeholder="Enter Location (Karjat, Murbad...)">
+<section class="gallery" id="gallery">
 
-        <!-- Property Category -->
-        <select>
-            <option value="">Category</option>
-            <option>1 BHK</option>
-            <option>2 BHK</option>
-            <option>3 BHK</option>
-            <option>Shop</option>
-            <option>Office</option>
-            <option>Land / Plot</option>
-        </select>
+    <h2>Property Gallery</h2>
 
-        <!-- Budget -->
-        <select>
-            <option value="">Budget</option>
-            <option>Below ₹10 Lakhs</option>
-            <option>₹10 - ₹25 Lakhs</option>
-            <option>₹25 - ₹50 Lakhs</option>
-            <option>₹50 Lakhs+</option>
-        </select>
+    <div class="gallery-container">
 
-        <!-- Button -->
-        <button>🔍 Search</button>
+        <img src="house1.jpg" alt="Property">
+
+        <img src="house2.jpg" alt="Property">
+
+        <img src="house1.jpg" alt="Property">
+
+        <img src="house2.jpg" alt="Property">
+
+        <img src="house1.jpg" alt="Property">
+
+        <img src="house2.jpg" alt="Property">
 
     </div>
+
 </section>
 
-<!-- Properties -->
-<section class="properties">
-    <h2>Featured Properties</h2>
 
-    <div class="property-card">
-        <img src="house1.jpg" alt="property">
-        <h3>2BHK in Karjat</h3>
-        <p>₹25 Lakhs</p>
-        <button>View Details</button>
-    </div>
 
-    <div class="property-card">
-        <img src="house2.jpg" alt="property">
-        <h3>Shop for Rent</h3>
-        <p>₹10,000/month</p>
-        <button>View Details</button>
-    </div>
-</section>
+<!-- =======================
+        CONTACT
+======================= -->
 
-<!-- About -->
-<section class="about">
-    <h2>Why Choose Us?</h2>
-    <p>
-        ✔ Trusted Local Property Dealer  
-        ✔ Transparent Deals  
-        ✔ Fast & Smooth Process  
-        ✔ Residential & Commercial Properties  
-    </p>
-</section>
+<section class="contact" id="contact">
 
-<!-- Contact -->
-<section class="contact">
     <h2>Contact Us</h2>
-    <p><strong>Office Address:</strong>Kadav market,Karjat</p>
-    <p><strong>Phone:</strong> 7276749570</p>
-    <p><strong>Email:</strong> info@shivshambho.com</p>
 
-    <div class="map">
-    <h3>Find Us On Map</h3>
-    <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1919.2748508519787!2d73.3728205496596!3d18.964094232827694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7f9505727a289%3A0xe40879539404d8e0!2sShiv%20shambho%20propertie&#39;s%20karjat!5e1!3m2!1sen!2sin!4v1770990733850!5m2!1sen!2sin"
-        width="100%" 
-        height="300" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy">
-    </iframe>
-</div>
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Shiv Shambho Properties</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Kadav Market, Karjat
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 7276749570
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@shivshambhoproperties.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                Mon - Sat : 9 AM - 7 PM
+            </p>
+
+        </div>
+
+        <div class="contact-map">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1919.2748508519787!2d73.3728205496596!3d18.964094232827694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7f9505727a289%3A0xe40879539404d8e0!2sShiv%20shambho%20propertie's%20karjat!5e1!3m2!1sen!2sin!4v1770990733850!5m2!1sen!2sin"
+                width="100%"
+                height="350"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+
+            </iframe>
+
+        </div>
+
+    </div>
 
 </section>
+
+
+
+<!-- =======================
+        FOOTER
+======================= -->
 
 <footer>
-    © 2026 Shiv Shambho Properties | All Rights Reserved
+
+    <div class="footer-content">
+
+        <h3>Shiv Shambho Properties</h3>
+
+        <p>
+            Buy • Sell • Rent
+        </p>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fab fa-instagram"></i></a>
+
+            <a href="https://wa.me/917276749570">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 Shiv Shambho Properties.
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
 </footer>
+
+
+
+<!-- Floating WhatsApp -->
+
+<a href="https://wa.me/917276749570"
+   class="floating-whatsapp"
+   target="_blank">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
